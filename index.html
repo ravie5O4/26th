@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f3e4dc">
+<title>For you</title>
+<link rel="stylesheet" href="css/style.css">
+<script type="importmap">{"imports":{"three":"./vendor/three/build/three.module.js","three/addons/":"./vendor/three/examples/jsm/"}}</script>
+</head>
+<body>
+<canvas id="gl"></canvas>
+
+<div id="fallback" hidden>
+  <svg id="fbsvg" viewBox="0 0 300 400" aria-hidden="true">
+    <defs><radialGradient id="r"><stop offset="0" stop-color="#c52a3d"/><stop offset="1" stop-color="#7d0c1c"/></radialGradient></defs>
+    <path style="--i:0" d="M150 330 L15 90 Q150 20 285 90Z" fill="#e2b896"/>
+    <g style="--i:1" fill="#4f7d3e"><ellipse cx="70" cy="130" rx="12" ry="40" transform="rotate(-40 70 130)"/><ellipse cx="230" cy="130" rx="12" ry="40" transform="rotate(40 230 130)"/><ellipse cx="150" cy="70" rx="14" ry="36"/></g>
+    <g style="--i:2" stroke="#6e0a18" stroke-width="2" fill="url(#r)"><circle cx="150" cy="170" r="34"/><circle cx="98" cy="150" r="26"/><circle cx="202" cy="150" r="26"/><circle cx="125" cy="108" r="24"/><circle cx="178" cy="106" r="24"/><circle cx="82" cy="205" r="22"/><circle cx="220" cy="205" r="22"/></g>
+    <circle style="--i:3" cx="62" cy="108" r="20" fill="#f2a07f"/>
+    <path style="--i:4" d="M150 300 L96 270 L96 330Z M150 300 L204 270 L204 330Z" fill="#dbeccb" stroke="#8fba78" stroke-width="2"/>
+  </svg>
+</div>
+
+<section id="intro">
+  <p id="kicker"></p>
+  <h1 id="title"></h1>
+  <p id="sub"></p>
+  <button id="start" disabled>Loading...</button>
+</section>
+
+<button id="envelope" aria-label="Open the letter">
+  <span class="hint"></span><span class="card"></span><span class="pk"></span><span class="flap"></span><span class="seal">&#9829;</span>
+</button>
+
+<div id="paper"><article class="sheet" id="sheet"></article></div>
+
+<noscript>This surprise needs JavaScript turned on.</noscript>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
